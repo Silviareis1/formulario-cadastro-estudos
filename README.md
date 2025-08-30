@@ -24,7 +24,7 @@ Além disso, a página inclui um rodapé com links para redes sociais (GitHub, L
 ## 🔗 Links
 
 - [Repositório no GitHub](https://github.com/Silviareis1/formulario-cadastro-estudos)
-- [Página do projeto no GitHub Pages](https://seu-usuario.github.io/seu-repositorio/)
+- [Página do projeto no GitHub Pages](https://silviareis1.github.io/formulario-cadastro-estudos/)
 
 ## 👩‍💻 Como usar
 
