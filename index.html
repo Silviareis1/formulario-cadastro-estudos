@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tag Form</title>
+   <meta name="description" content="Formulário de Cadastro">
+   <meta name="author" content="Silvia Reis">
+   <link rel="stylesheet" href="style.css">
+   <link rel="shortcut icon" href="img/form-edit.ico" type="image/x-icon">
+</head>
+
+<body>
+   <header>
+      <h1>Formulário de Cadastro</h1>
+   </header>
+   <main>
+      <form action="#" method="post" enctype="multipart/form-data">
+
+         <fieldset>
+            <legend>Dados Pessoais</legend>
+            <div class="input-container">
+               <label for="name">Nome Completo:</label>
+               <input type="text" id="name" name="name" required placeholder="Digite seu nome completo" autofocus>
+            </div>
+
+            <div class="input-container">
+               <label for="age">Idade:</label>
+               <input type="number" id="age" name="age" required min="0" placeholder="Digite sua idade" max="100">
+            </div>
+            <div class="input-container">
+               <label for="email">E-mail:</label>
+               <input type="email" id="email" name="email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                  title="Por favor, insira um e-mail válido." placeholder="exemplo@dominio.com">
+            </div>
+
+            <div class="input-container">
+               <label for="phone">Telefone:</label>
+               <input type="tel" id="phone" name="phone" required pattern="\(\d{2}\) \d{4,5}-\d{4}"
+                  title="Por favor, insira um telefone no formato (XX) XXXXX-XXXX" placeholder="(XX) XXXXX-XXXX">
+            </div>
+
+            <div class="input-container">
+               <label for="birthdate">Data de Nascimento:</label>
+               <input type="date" id="birthdate" name="birthdate" required>
+            </div>
+         </fieldset>
+         <fieldset>
+            <legend>Dados Profissionais</legend>
+            <div class="input-container">
+               <label for="companyname">Nome da empresa:</label>
+               <input type="text" id="companyname" name="companyname" required placeholder="Digite o nome da empresa">
+            </div>
+
+            <div class="input-container">
+               <label for="companyjobtitle">Cargo na empresa:</label>
+               <input type="text" id="companyjobtitle" name="companyjobtitle" required
+                  placeholder="Digite seu cargo na empresa">
+            </div>
+
+            <div class="input-container">
+               <label for="arquivo">Currículo:</label>
+               <input type="file" id="arquivo" name="arquivo" accept=".pdf, .doc, .docx">
+            </div>
+         </fieldset>
+
+         <input class="button-container" type="submit" value="Cadastrar">
+
+      </form>
+   </main>
+   <footer>
+      <address>
+         &copy; <time datetime="2025">2025</time> Formulário de Cadastro. Todos os direitos reservados. <br>
+         Desenvolvido por Silvia Reis: <br>
+         <a href="http://github.com/silviareis1" target="_blank" rel="noopener noreferrer">
+            <img src="https://icons.iconarchive.com/icons/social-media-icons/glossy-social/32/Github-icon.png"
+               width="32" height="32" alt="GitHub">
+         </a>
+         <a href="http://linkedin.com/in/silviareis1" target="_blank" rel="noopener noreferrer">
+            <img src="https://icons.iconarchive.com/icons/social-media-icons/glossy-social/32/Linkedin-icon.png"
+               width="32" height="32" alt="LinkedIn">
+         </a>
+         <a href="#" target="_blank" rel="noopener noreferrer">
+            <img src="https://icons.iconarchive.com/icons/social-media-icons/glossy-social/32/Whatsapp-icon.png"
+               width="32" height="32" alt="WhatsApp">
+         </a>
+         <a href="mailto:silviareis104@gmail.com" target="_blank" rel="noopener noreferrer">
+            <img src="https://icons.iconarchive.com/icons/social-media-icons/glossy-social/32/Email-icon.png" width="32"
+               height="32" alt="Email">
+         </a>
+      </address>
+
+   </footer>
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+:root{
+   --main-bg-color: #f9f9f9;
+   --main-border-color: #ccc;
+   --main-text-color: rgb(136, 4, 165);
+   --hover-bg-color: #a5b4f76d;
+   --hover-border-color: rgb(136, 4, 165);
+   --hover-box-shadow: 0 0 5px rgba(136, 4, 165, 0.7);
+}
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+*{
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+   font-family: 'Lato', sans-serif;
+}
+main{
+   max-width: 600px;
+   margin: 20px auto;
+   padding: 20px;
+   border: 1px solid var(--main-border-color);
+   border-radius: 10px;
+   background-color: var(--main-bg-color);
+   font-weight: 500;
+   font-style: normal; 
+}
+fieldset{
+   background-color: #eee;
+   border: 1px solid var(--main-border-color);
+   border-radius: 10px;
+   padding: 10px;
+   margin-bottom: 20px;
+}
+legend{
+   font-style: italic;
+   font-weight: bold;
+   margin-bottom: 10px;
+   background-color: var(--hover-bg-color);
+   padding: 5px;
+   border-radius: 5px;
+   color: var(--main-text-color);
+}
+.input-container{
+   display: flex;
+   flex-direction: column;
+   margin-bottom: 15px;
+   color: var(--main-text-color);
+}
+input{
+   border: 1px solid var(--main-border-color);
+   border-radius: 5px;
+   padding: 8px;
+   font-size: 12px; 
+}
+input:hover{
+   border-color: var(--hover-border-color);
+   box-shadow: var(--hover-box-shadow);
+}
+
+.button-container{
+   background-color: var(--hover-bg-color);
+   border: 1px solid var(--hover-border-color);
+   border-radius: 10px;
+   padding: 10px;
+   font-size: 14px;
+   color: var(--main-text-color);
+   cursor: pointer;
+   transition: all 0.3s ease;
+}
+.button-container:hover{
+   background-color: var(--hover-bg-color);
+   border-color: var(--hover-border-color);
+   box-shadow: var(--hover-box-shadow);
+   font-weight: bold;
+   color: var(--main-text-color);
+}
+header, footer{
+   text-align: center;
+   padding: 10px;
+   background-color: var(--hover-bg-color);
+   box-shadow: 5px 5px 5px rgba(136, 4, 165, 0.5);
+   color: var(--main-text-color);
+   border-radius: 40px 10px;
+   margin: 10px auto;
+   max-width: 600px;
+   font-weight: 400;
+   line-height: 1.5;
+}
