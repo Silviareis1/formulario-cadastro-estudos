@@ -26,7 +26,7 @@ Além disso, a página inclui um rodapé com links para redes sociais (GitHub, L
 - [Repositório no GitHub](https://github.com/Silviareis1/formulario-cadastro-estudos)
 - [Página do projeto no GitHub Pages](https://silviareis1.github.io/formulario-cadastro-estudos/)
 
-## 👩‍💻 Como usar
+## 👩🏽‍💻 Como usar
 
 1. Clone o repositório:
    ```sh
@@ -34,6 +34,6 @@ Além disso, a página inclui um rodapé com links para redes sociais (GitHub, L
    ```
 2. Abra o arquivo `index.html` em seu navegador.
 
-## Licença
+## 📜Licença
 
 Este projeto está sob a licença MIT.
